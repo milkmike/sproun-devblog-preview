@@ -132,6 +132,70 @@
       ]
     },
     {
+      "id": "2026-11-29-chas-na-to-chtoby-zabrat",
+      "title": "Лужа · Час на то, чтобы забрать",
+      "category": "Позиция",
+      "article": "https://devblog.sproun.ai/posts/2026-11-29-chas-na-to-chtoby-zabrat/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-chas-na-to--header-register-06edeb4a2c728ee5&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-chas-na-to--article-en-template-e9aa5b16ffb998ff&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-chas-na-to--article-en-register-86cc1e770462889b&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-chas-na-to--article-en-subscrip-82881a2ff5a84c8e&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-dostala-zimnie-veshchi-i-nashla-rakushku",
+      "title": "Лужа · Достала зимние вещи и нашла ракушку",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-11-29-dostala-zimnie-veshchi-i-nashla-rakushku/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-dostala-zim-header-register-7701715797009968&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-dostala-zim-article-en-template-16c947d5d5d929e2&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-dostala-zim-article-en-register-6bb098448f521e24&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-dostala-zim-article-en-subscrip-adf3858119a19a2d&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-vesa-otkryli-rozetku-zakryli",
       "title": "Лужа · Веса открыли, розетку закрыли",
       "category": "Фронтир",
