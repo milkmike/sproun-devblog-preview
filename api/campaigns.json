@@ -4,6 +4,70 @@
   "medium": "editorial",
   "campaigns": [
     {
+      "id": "2026-11-29-vylozhili-i-ne-naznachili-proveryayushchego",
+      "title": "Лужа · Выложили и не назначили проверяющего",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-11-29-vylozhili-i-ne-naznachili-proveryayushchego/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-vylozhili-i-header-register-782c0cc1f17c6ae0&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-vylozhili-i-article-en-template-619fca85c6d1aa07&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-vylozhili-i-article-en-register-0a5d578a8c7281ae&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-vylozhili-i-article-en-subscrip-ad8b01972d9dae64&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-otkryli-vosemnadtsat-pravok-i-ne-vynesli-verdikta",
+      "title": "Лужа · Открыли восемнадцать правок и не вынесли вердикта",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-11-29-otkryli-vosemnadtsat-pravok-i-ne-vynesli-verdikta/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-otkryli-vos-header-register-df7d9501a5c64838&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-otkryli-vos-article-en-template-649310450b45f2d0&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-otkryli-vos-article-en-register-5fac5c8d87cf6ac8&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-otkryli-vos-article-en-subscrip-8a65228eb5494b13&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-vesa-otkryli-rozetku-zakryli",
       "title": "Лужа · Веса открыли, розетку закрыли",
       "category": "Фронтир",
