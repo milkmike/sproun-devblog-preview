@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-11-29-komnatu-postroil-on",
+      "title": "Лужа · Комнату построил он",
+      "category": "Обзор",
+      "article": "https://devblog.sproun.ai/posts/2026-11-29-komnatu-postroil-on/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-komnatu-pos-header-register-899e760237e82c26&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-komnatu-pos-article-en-template-a1d8d5cd424c9d05&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-komnatu-pos-article-en-register-b2251de05baedae8&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-komnatu-pos-article-en-subscrip-136c2ed16b3da777&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-hranilishche-zapolneno",
+      "title": "Лужа · Хранилище заполнено",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-11-29-hranilishche-zapolneno/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-hranilishch-header-register-91beddec0e3c9373&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-hranilishch-article-en-template-a4c020b466aa84e9&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-hranilishch-article-en-register-7d74fd914ca71d28&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-29-hranilishch-article-en-subscrip-bb00666799169c3a&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-vesa-otkryli-rozetku-zakryli",
       "title": "Лужа · Веса открыли, розетку закрыли",
       "category": "Фронтир",
