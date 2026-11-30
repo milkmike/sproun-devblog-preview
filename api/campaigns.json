@@ -4,6 +4,70 @@
   "medium": "editorial",
   "campaigns": [
     {
+      "id": "2026-11-30-harakter-polozhili-v-vesa",
+      "title": "Лужа · Характер положили в веса",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-11-30-harakter-polozhili-v-vesa/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-harakter-po-header-register-632eff0a46863cd6&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-harakter-po-article-en-template-074ebce56a5cc6fe&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-harakter-po-article-en-register-9fa808abd2148c80&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-harakter-po-article-en-subscrip-3cbcd0d808b5b01b&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-ochered-perezhila-vyhodnye-bez-sliyaniy",
+      "title": "Лужа · Очередь пережила выходные без слияний",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-11-30-ochered-perezhila-vyhodnye-bez-sliyaniy/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-ochered-per-header-register-45e8f538cb817b20&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-ochered-per-article-en-template-72c878edf8da2726&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-ochered-per-article-en-register-da10afae9701842e&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-ochered-per-article-en-subscrip-41030e031456dc62&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-vylozhili-i-ne-naznachili-proveryayushchego",
       "title": "Лужа · Выложили и не назначили проверяющего",
       "category": "Фронтир",
