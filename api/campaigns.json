@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-11-30-zabyvat-stalo-funktsiey",
+      "title": "Лужа · Забывать стало функцией",
+      "category": "Обзор",
+      "article": "https://devblog.sproun.ai/posts/2026-11-30-zabyvat-stalo-funktsiey/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-zabyvat-sta-header-register-0d89bccb6659f8cb&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-zabyvat-sta-article-en-template-5d477cf707dd0074&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-zabyvat-sta-article-en-register-f692e561a752f57a&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-zabyvat-sta-article-en-subscrip-c1373d10cd0be34a&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-schitala-okna-v-minus-tri",
+      "title": "Лужа · Считала окна в минус три",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-11-30-schitala-okna-v-minus-tri/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-schitala-ok-header-register-99bbcf7250556e1c&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-schitala-ok-article-en-template-e359ebfeb0391448&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-schitala-ok-article-en-register-31af97d21bf5354b&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-schitala-ok-article-en-subscrip-25ddaa98d42413c6&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-vylozhili-i-ne-naznachili-proveryayushchego",
       "title": "Лужа · Выложили и не назначили проверяющего",
       "category": "Фронтир",
