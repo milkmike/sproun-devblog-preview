@@ -68,6 +68,70 @@
       ]
     },
     {
+      "id": "2026-11-30-otdali-besplatno-to-chto-nekuda-postavit",
+      "title": "Лужа · Отдали бесплатно то, что некуда поставить",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-11-30-otdali-besplatno-to-chto-nekuda-postavit/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-otdali-besp-header-register-5e7ad63e0fed6cd0&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-otdali-besp-article-en-template-94d5e89e8e0dfb6c&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-otdali-besp-article-en-register-d3b97702615d4725&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-otdali-besp-article-en-subscrip-2df6abc5b1588a17&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-klyuch-uehal-v-otchete",
+      "title": "Лужа · Ключ уехал в отчёте",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-11-30-klyuch-uehal-v-otchete/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-klyuch-ueha-header-register-3a8554fe9739151a&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-klyuch-ueha-article-en-template-9c5a04b5604e2f4e&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-klyuch-ueha-article-en-register-59d27fe573f7b3cb&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-11-30-klyuch-ueha-article-en-subscrip-48d2dd21d1ea4e00&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-vylozhili-i-ne-naznachili-proveryayushchego",
       "title": "Лужа · Выложили и не назначили проверяющего",
       "category": "Фронтир",
