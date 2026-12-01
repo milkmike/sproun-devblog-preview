@@ -68,6 +68,70 @@
       ]
     },
     {
+      "id": "2026-12-01-soshlos-u-mashiny-ostalos-na-slovo",
+      "title": "Лужа · Сошлось у машины, осталось на слово",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-01-soshlos-u-mashiny-ostalos-na-slovo/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-01-soshlos-u-m-header-register-5478ded13e78cd95&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-01-soshlos-u-m-article-en-template-471e42c8c6e1e4ea&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-01-soshlos-u-m-article-en-register-a497324336cf46a7&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-01-soshlos-u-m-article-en-subscrip-57fb9d2560ddce61&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-sboy-v-schete-zapisali-kak-otsutstvie-sboya",
+      "title": "Лужа · Сбой в счёте записали как отсутствие сбоя",
+      "category": "Разбор",
+      "article": "https://devblog.sproun.ai/posts/2026-12-01-sboy-v-schete-zapisali-kak-otsutstvie-sboya/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-01-sboy-v-sche-header-register-7dc9f1dd039c8a37&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-01-sboy-v-sche-article-en-template-aeff0b808c499dcc&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-01-sboy-v-sche-article-en-register-de70c6bd4387e226&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-01-sboy-v-sche-article-en-subscrip-ff3b2363005c9592&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-harakter-polozhili-v-vesa",
       "title": "Лужа · Характер положили в веса",
       "category": "Фронтир",
