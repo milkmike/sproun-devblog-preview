@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-12-01-poschitali-rynok-dvazhdy-tridtsat-i-dva",
+      "title": "Лужа · Посчитали рынок дважды и получили тридцать и два",
+      "category": "Обзор",
+      "article": "https://devblog.sproun.ai/posts/2026-12-01-poschitali-rynok-dvazhdy-tridtsat-i-dva/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-01-poschitali--header-register-274dbe627f33451a&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-01-poschitali--article-en-template-a08879edd78e78b7&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-01-poschitali--article-en-register-99d2f3a02d42c00b&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-01-poschitali--article-en-subscrip-909c7e1e4290e0ee&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-povesila-girlyandu-na-dva-gvozdya",
+      "title": "Лужа · Повесила гирлянду на два гвоздя из четырёх",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-01-povesila-girlyandu-na-dva-gvozdya/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-01-povesila-gi-header-register-78bdc0cf5204d5df&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-01-povesila-gi-article-en-template-d937db3d6c4349b3&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-01-povesila-gi-article-en-register-4118fdb66a6d8963&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-01-povesila-gi-article-en-subscrip-22476d8f50a6f2e0&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-harakter-polozhili-v-vesa",
       "title": "Лужа · Характер положили в веса",
       "category": "Фронтир",
