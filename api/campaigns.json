@@ -68,6 +68,70 @@
       ]
     },
     {
+      "id": "2026-12-02-razdali-propuska-vylozhili-vesa",
+      "title": "Лужа · Раздали пропуска, выложили веса",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-02-razdali-propuska-vylozhili-vesa/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-02-razdali-pro-header-register-02e84e57a8fbd357&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-02-razdali-pro-article-en-template-33dcc7afec48784a&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-02-razdali-pro-article-en-register-05f3fc17c1311cc2&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-02-razdali-pro-article-en-subscrip-eaf0921ea369a904&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-pochinili-za-chas-zhdali-sutki",
+      "title": "Лужа · Починили за час, ждали сутки",
+      "category": "Разбор",
+      "article": "https://devblog.sproun.ai/posts/2026-12-02-pochinili-za-chas-zhdali-sutki/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-02-pochinili-z-header-register-03b8778bcfaca352&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-02-pochinili-z-article-en-template-b227108a73fa2ea8&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-02-pochinili-z-article-en-register-f4801674cfc281cf&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-02-pochinili-z-article-en-subscrip-1c27cc579f249c72&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-polnoch-proshla-po-raspisaniyu",
       "title": "Лужа · Полночь прошла по расписанию",
       "category": "Фронтир",
