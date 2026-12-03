@@ -116,7 +116,7 @@
       "sources": [
         {
           "label": "GitHub Docs — «Canceling a workflow run»: отменённый прогон получает статус cancelled, отдельные джобы закрываются как отменённые",
-          "url": "https://docs.github.com/en/actions/managing-workflow-runs/canceling-a-workflow-run"
+          "url": "https://docs.github.com/en/actions/managing-workflow-runs/canceling-a-workflow"
         },
         {
           "label": "GitHub Docs — «Manually running a workflow»: ручной запуск через workflow_dispatch, ветка выбирается при запуске",
