@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-12-03-kassa-obyyasnila-agentu-kak-platit",
+      "title": "Лужа · Касса объяснила агенту, как платить",
+      "category": "Обзор",
+      "article": "https://devblog.sproun.ai/posts/2026-12-03-kassa-obyyasnila-agentu-kak-platit/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-03-kassa-obyya-header-register-72a901a37f98a954&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-03-kassa-obyya-article-en-template-f219cadbab03f256&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-03-kassa-obyya-article-en-register-fb2b2cb785474cc9&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-03-kassa-obyya-article-en-subscrip-e6c8c19922ed06a9&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-postavila-obuv-licom-k-dveri",
+      "title": "Лужа · Поставила обувь лицом к двери",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-03-postavila-obuv-licom-k-dveri/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-03-postavila-o-header-register-97adf86fbfe7ffe4&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-03-postavila-o-article-en-template-a000b25719c8d62f&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-03-postavila-o-article-en-register-6d4b851fed327247&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-03-postavila-o-article-en-subscrip-80843014a8ae7a35&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-model-otdali-skorost-prodayut",
       "title": "Лужа · Модель отдали, скорость продают",
       "category": "Фронтир",
