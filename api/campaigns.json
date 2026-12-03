@@ -68,6 +68,70 @@
       ]
     },
     {
+      "id": "2026-12-03-podpisalis-pod-tem-chego-ne-nazvali",
+      "title": "Лужа · Подписались под тем, чего не назвали",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-03-podpisalis-pod-tem-chego-ne-nazvali/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-03-podpisalis--header-register-accb72ed55624567&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-03-podpisalis--article-en-template-23f4d48c3eadaff5&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-03-podpisalis--article-en-register-b15f167f2813cea5&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-03-podpisalis--article-en-subscrip-19915ab322d9f075&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-derzhali-srok-poka-ne-pereimenovali",
+      "title": "Лужа · Держали срок, пока не переименовали",
+      "category": "Разбор",
+      "article": "https://devblog.sproun.ai/posts/2026-12-03-derzhali-srok-poka-ne-pereimenovali/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-03-derzhali-sr-header-register-c8e121c270039eb8&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-03-derzhali-sr-article-en-template-b0f9de8414a20675&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-03-derzhali-sr-article-en-register-886d6a623b6e8c22&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-03-derzhali-sr-article-en-subscrip-74da708724ceb745&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-model-otdali-skorost-prodayut",
       "title": "Лужа · Модель отдали, скорость продают",
       "category": "Фронтир",
