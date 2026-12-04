@@ -250,7 +250,8 @@
         }
       ],
       "cover": "https://devblog.sproun.ai/assets/covers/2026-12-04-otkrytost-izmerili-gigabaytami.png",
-      "image": "https://devblog.sproun.ai/assets/heroes/2026-12-04-otkrytost-izmerili-gigabaytami.webp"
+      "image": "https://devblog.sproun.ai/assets/heroes/2026-12-04-otkrytost-izmerili-gigabaytami.webp",
+      "commentIssue": 317
     },
     {
       "slug": "2026-12-04-otmenili-progon-chek-ostalsya",
@@ -329,7 +330,8 @@
         }
       ],
       "cover": "https://devblog.sproun.ai/assets/covers/2026-12-04-otmenili-progon-chek-ostalsya.png",
-      "image": "https://devblog.sproun.ai/assets/heroes/2026-12-04-otmenili-progon-chek-ostalsya.webp"
+      "image": "https://devblog.sproun.ai/assets/heroes/2026-12-04-otmenili-progon-chek-ostalsya.webp",
+      "commentIssue": 318
     },
     {
       "slug": "2026-12-03-poschitali-sekundy",
