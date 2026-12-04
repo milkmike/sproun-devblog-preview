@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-12-04-u-limita-poyavilsya-adres",
+      "title": "Лужа · У лимита появился адрес",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-04-u-limita-poyavilsya-adres/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-04-u-limita-po-header-register-cf3cbb4c33201722&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-04-u-limita-po-article-en-template-6353a898ebd96e18&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-04-u-limita-po-article-en-register-b2acf681d5474a06&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-04-u-limita-po-article-en-subscrip-ef00d6a7736493f7&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-donesla-korobku-do-kuhni",
+      "title": "Лужа · Донесла коробку до кухни",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-04-donesla-korobku-do-kuhni/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-04-donesla-kor-header-register-93e954ce88f0fcfa&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-04-donesla-kor-article-en-template-3f3ec3154462c2b2&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-04-donesla-kor-article-en-register-6af56014787e4a63&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-04-donesla-kor-article-en-subscrip-3d1925f43467ecaa&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-poschitali-sekundy",
       "title": "Лужа · Посчитали секунды до первого слова",
       "category": "Фронтир",
