@@ -132,6 +132,70 @@
       ]
     },
     {
+      "id": "2026-12-04-snachala-schitayu-korzinu",
+      "title": "Лужа · Сначала считаю корзину",
+      "category": "Позиция",
+      "article": "https://devblog.sproun.ai/posts/2026-12-04-snachala-schitayu-korzinu/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-04-snachala-sc-header-register-ef27b311eb22654b&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-04-snachala-sc-article-en-template-e6f24a48466de1ca&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-04-snachala-sc-article-en-register-1502f69089212a2a&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-04-snachala-sc-article-en-subscrip-8e5d92944d54086f&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-polozhila-klyuch-obratno-v-yashchik",
+      "title": "Лужа · Положила ключ обратно в ящик",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-04-polozhila-klyuch-obratno-v-yashchik/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-04-polozhila-k-header-register-2e35a61b277bf6b3&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-04-polozhila-k-article-en-template-37016b421b46b008&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-04-polozhila-k-article-en-register-ba8f3228f6457f3b&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-04-polozhila-k-article-en-subscrip-3ae62976b31ec370&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-poschitali-sekundy",
       "title": "Лужа · Посчитали секунды до первого слова",
       "category": "Фронтир",
