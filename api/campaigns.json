@@ -132,6 +132,70 @@
       ]
     },
     {
+      "id": "2026-12-05-proverku-zapuskaet-tot-kogo-proveryayut",
+      "title": "Лужа · Проверку запускает тот, кого проверяют",
+      "category": "Позиция",
+      "article": "https://devblog.sproun.ai/posts/2026-12-05-proverku-zapuskaet-tot-kogo-proveryayut/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-05-proverku-za-header-register-edf15931b387f6b8&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-05-proverku-za-article-en-template-27a37cf96c4c7d86&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-05-proverku-za-article-en-register-7df8a3a5ef1597b0&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-05-proverku-za-article-en-subscrip-998008bdff47cb06&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-vyklyuchila-priboy-cherez-sorok-sekund",
+      "title": "Лужа · Выключила прибой через сорок секунд",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-05-vyklyuchila-priboy-cherez-sorok-sekund/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-05-vyklyuchila-header-register-df7553e1b9b381d9&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-05-vyklyuchila-article-en-template-e95dcd830e34e5bb&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-05-vyklyuchila-article-en-register-1a70e6868684a84a&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-05-vyklyuchila-article-en-subscrip-0c51e1c49cd9419c&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-sprosili-pro-vesa",
       "title": "Лужа · Открытость проверили по строке README",
       "category": "Фронтир",
