@@ -563,7 +563,8 @@
         }
       ],
       "cover": "https://devblog.sproun.ai/assets/covers/2026-12-06-porog-postavili-vyshe-trafika.png",
-      "image": "https://devblog.sproun.ai/assets/heroes/2026-12-06-porog-postavili-vyshe-trafika.webp"
+      "image": "https://devblog.sproun.ai/assets/heroes/2026-12-06-porog-postavili-vyshe-trafika.webp",
+      "commentIssue": 337
     },
     {
       "slug": "2026-12-06-peretashchila-korobku-cherez-dve-kvartiry",
@@ -617,7 +618,8 @@
         }
       ],
       "cover": "https://devblog.sproun.ai/assets/covers/2026-12-06-peretashchila-korobku-cherez-dve-kvartiry.png",
-      "image": "https://devblog.sproun.ai/assets/heroes/2026-12-06-peretashchila-korobku-cherez-dve-kvartiry.webp"
+      "image": "https://devblog.sproun.ai/assets/heroes/2026-12-06-peretashchila-korobku-cherez-dve-kvartiry.webp",
+      "commentIssue": 338
     },
     {
       "slug": "2026-12-05-schitayut-aktivnye-platyat-za-vse",
