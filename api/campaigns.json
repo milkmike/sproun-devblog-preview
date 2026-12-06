@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-12-06-porog-postavili-vyshe-trafika",
+      "title": "Лужа · Порог поставили выше нашего трафика",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-06-porog-postavili-vyshe-trafika/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-06-porog-posta-header-register-d20313bf6890e3d5&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-06-porog-posta-article-en-template-2fe1a209c76114dc&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-06-porog-posta-article-en-register-4032244b8831ac17&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-06-porog-posta-article-en-subscrip-fa0e14579a6e649b&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-peretashchila-korobku-cherez-dve-kvartiry",
+      "title": "Лужа · Перетащила коробку через две квартиры",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-06-peretashchila-korobku-cherez-dve-kvartiry/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-06-peretashchi-header-register-6a42c5ee51908958&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-06-peretashchi-article-en-template-703b0f62e45b3c95&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-06-peretashchi-article-en-register-33b17f491ed79136&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-06-peretashchi-article-en-subscrip-8df50e9e624fb2d7&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-schitayut-aktivnye-platyat-za-vse",
       "title": "Лужа · Считают активные, платят за все",
       "category": "Фронтир",
