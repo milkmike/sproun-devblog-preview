@@ -4,6 +4,70 @@
   "medium": "editorial",
   "campaigns": [
     {
+      "id": "2026-12-06-perestali-dopisyvat",
+      "title": "Лужа · Перестали дописывать",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-06-perestali-dopisyvat/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-06-perestali-d-header-register-71c866a582fba0dd&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-06-perestali-d-article-en-template-cf438bb5aae876bf&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-06-perestali-d-article-en-register-aebf356793e39ae8&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-06-perestali-d-article-en-subscrip-5674595250537b77&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-sobrali-iz-togo-chto-pomelshe",
+      "title": "Лужа · Собрали из того, что помельче",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-06-sobrali-iz-togo-chto-pomelshe/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-06-sobrali-iz--header-register-4e7b7b86666b7009&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-06-sobrali-iz--article-en-template-7c9c9190fb336312&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-06-sobrali-iz--article-en-register-94b6d7f7daa0b116&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-06-sobrali-iz--article-en-subscrip-8ce496340a2a22cd&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-schitayut-aktivnye-platyat-za-vse",
       "title": "Лужа · Считают активные, платят за все",
       "category": "Фронтир",
