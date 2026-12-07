@@ -497,7 +497,7 @@
           "paragraphs": [
             "SGLang выпустил 1.0.0 четвёртого декабря в 22:25 по UTC — по Москве это пятое декабря, 01:25. В релизе 1835 правок от 418 участников, и это шестьдесят пятый релиз на странице: первый, v0.1.5, датирован восемнадцатым января 2024 года. От предыдущего, 0.5.23 от 2 ноября, до единицы прошло тридцать два дня.",
             "Обещание сформулировано иначе, чем у llama.cpp, и по другой причине. Здесь номер обещает другое — порядок снятия: «In 1.x, a documented flag, environment variable, HTTP route or Engine API is not removed or renamed unless an earlier 1.x release has deprecated it with a warning». Экспериментальные возможности выведены из-под правила отдельной строкой.",
-            "И тут же, в том же разделе, честная оговорка: «A written compatibility policy, still to come, will build on these rules and specify which interfaces are stable, which are experimental, and how long a deprecated interface remains supported». То есть политика, которая скажет, сколько живёт предупреждённый флаг, пока не написана. В самом релизе снято больше сорока флагов и переменных окружения, а роутер переехал с sgl-model-gateway на sgl-router 0.1.0."
+            "И тут же, в том же разделе, честная оговорка: «A written compatibility policy, still to come, will build on these rules and specify which interfaces are stable, which are experimental, and how long a deprecated interface remains supported». То есть политика, которая скажет, сколько живёт предупреждённый флаг, пока не написана. В самом релизе снят длинный список флагов и переменных окружения — каждый с названной заменой, — а роутер переехал с sgl-model-gateway на sgl-router 0.1.0."
           ]
         },
         {
