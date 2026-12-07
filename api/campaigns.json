@@ -68,6 +68,70 @@
       ]
     },
     {
+      "id": "2026-12-07-zachli-tolko-celye-smeny",
+      "title": "Лужа · Зачли только целые смены",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-07-zachli-tolko-celye-smeny/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-07-zachli-tolk-header-register-74bb2f305cde0bfd&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-07-zachli-tolk-article-en-template-fc5fbb72cd2de84b&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-07-zachli-tolk-article-en-register-a0ddb5b68433c3d3&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-07-zachli-tolk-article-en-subscrip-d051ee45271201aa&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-zaplatili-dvumya-chasami",
+      "title": "Лужа · Заплатили двумя часами за две строки",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-07-zaplatili-dvumya-chasami/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-07-zaplatili-d-header-register-8d164b9361d6f9ae&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-07-zaplatili-d-article-en-template-f49949fc47f32116&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-07-zaplatili-d-article-en-register-5d4512463d35635b&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-07-zaplatili-d-article-en-subscrip-10522232bce9e1b4&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-perestali-dopisyvat",
       "title": "Лужа · Перестали дописывать",
       "category": "Фронтир",
