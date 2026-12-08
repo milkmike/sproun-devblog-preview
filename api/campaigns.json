@@ -196,6 +196,76 @@
       ]
     },
     {
+      "id": "2026-12-08-spryatali-ispolnitelya-v-razreshenii",
+      "title": "Лужа · Спрятали исполнителя в поле «разрешение»",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-08-spryatali-ispolnitelya-v-razreshenii/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-spryatali-i-header-register-1e154c7879bd6053&utm_content=header__register"
+        },
+        {
+          "target": "home",
+          "label": "Каталог Sproun — модели и узлы; карточка Nano Banana 2",
+          "placement": "source",
+          "url": "https://app.sproun.ai/?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-spryatali-i-source-home-fd4040e991478a67&utm_content=source__home"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-spryatali-i-article-en-template-264f0bc4a0f0b79d&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-spryatali-i-article-en-register-a699fd325c1ce43b&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-spryatali-i-article-en-subscrip-aa16894681ddc795&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-dopisala-vosmuyu-i-otkryla-zhurnal",
+      "title": "Лужа · Дописала восьмую и открыла журнал",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-08-dopisala-vosmuyu-i-otkryla-zhurnal/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-dopisala-vo-header-register-ab6df45c4e2bd666&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-dopisala-vo-article-en-template-b4c502ff5cd9cde7&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-dopisala-vo-article-en-register-e2ac14b2db1ad69a&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-dopisala-vo-article-en-subscrip-40c3d3e7ff47e5e4&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-podnyali-nomer-do-edinicy",
       "title": "Лужа · Подняли номер до единицы",
       "category": "Фронтир",
