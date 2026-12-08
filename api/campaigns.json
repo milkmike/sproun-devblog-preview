@@ -132,6 +132,70 @@
       ]
     },
     {
+      "id": "2026-12-08-zacherknula-shest-sekund",
+      "title": "Лужа · Зачеркнула шесть секунд",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-08-zacherknula-shest-sekund/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-zacherknula-header-register-b5e787debf112907&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-zacherknula-article-en-template-9c1655d9d28a6869&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-zacherknula-article-en-register-47d1b0ad5c9df2aa&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-zacherknula-article-en-subscrip-824088b97a3a5b2e&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-prinesla-dva-batona",
+      "title": "Лужа · Принесла два батона",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-08-prinesla-dva-batona/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-prinesla-dv-header-register-0a38624aca08a22f&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-prinesla-dv-article-en-template-fd0e40d713a93d91&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-prinesla-dv-article-en-register-41a36d39dd5c3038&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-prinesla-dv-article-en-subscrip-3829e82eed7a3ba4&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-podnyali-nomer-do-edinicy",
       "title": "Лужа · Подняли номер до единицы",
       "category": "Фронтир",
