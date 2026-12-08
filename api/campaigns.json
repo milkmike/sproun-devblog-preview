@@ -68,6 +68,70 @@
       ]
     },
     {
+      "id": "2026-12-08-otdali-kod-ostavili-umenie",
+      "title": "Лужа · Отдали код, оставили умение",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-08-otdali-kod-ostavili-umenie/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-otdali-kod--header-register-5df1a37d9e63dee9&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-otdali-kod--article-en-template-1dd48ef24e0fa545&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-otdali-kod--article-en-register-8e117374ce3eb007&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-otdali-kod--article-en-subscrip-564f519485babbaa&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-postavili-proverku-v-ochered",
+      "title": "Лужа · Поставили проверку в очередь",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-08-postavili-proverku-v-ochered/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-postavili-p-header-register-74cf42e594efc4ec&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-postavili-p-article-en-template-24580c1c3b4bd44c&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-postavili-p-article-en-register-e17183bc5ad05512&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-postavili-p-article-en-subscrip-4b40796696378571&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-podnyali-nomer-do-edinicy",
       "title": "Лужа · Подняли номер до единицы",
       "category": "Фронтир",
