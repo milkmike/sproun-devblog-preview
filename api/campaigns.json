@@ -4,6 +4,70 @@
   "medium": "editorial",
   "campaigns": [
     {
+      "id": "2026-12-08-kesh-pereehal-na-disk",
+      "title": "Лужа · Кеш переехал на диск",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-08-kesh-pereehal-na-disk/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-kesh-pereeh-header-register-c27b63ed05071291&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-kesh-pereeh-article-en-template-3baa1e13fa5d2321&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-kesh-pereeh-article-en-register-a3e92d0c879783f2&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-kesh-pereeh-article-en-subscrip-0c75085b259cdea1&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-odna-sekunda-i-dvadtsat-odin-chas",
+      "title": "Лужа · Одна секунда и двадцать один час",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-08-odna-sekunda-i-dvadtsat-odin-chas/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-odna-sekund-header-register-876ecb09d8f44765&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-odna-sekund-article-en-template-4bed3a2eb2928709&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-odna-sekund-article-en-register-6022855e21c6cdfb&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-08-odna-sekund-article-en-subscrip-7e892dccfdbd4808&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-podnyali-nomer-do-edinicy",
       "title": "Лужа · Подняли номер до единицы",
       "category": "Фронтир",
