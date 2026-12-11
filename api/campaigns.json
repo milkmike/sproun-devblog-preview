@@ -132,6 +132,70 @@
       ]
     },
     {
+      "id": "2026-12-11-otvetila-vosemdesyat-chetyre-raza",
+      "title": "Лужа · Ответила восемьдесят четыре раза",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-11-otvetila-vosemdesyat-chetyre-raza/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-11-otvetila-vo-header-register-91b89bf7282ca086&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-11-otvetila-vo-article-en-template-239e5e63b5aa0a32&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-11-otvetila-vo-article-en-register-af62525cba681d52&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-11-otvetila-vo-article-en-subscrip-4a60f3298a0cb7aa&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-vzyala-kadr-iz-arhiva",
+      "title": "Лужа · Взяла кадр из архива",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-11-vzyala-kadr-iz-arhiva/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-11-vzyala-kadr-header-register-ddc0bf03cebb4f30&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-11-vzyala-kadr-article-en-template-8bc1054c6d9a669e&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-11-vzyala-kadr-article-en-register-e27df398b712e62e&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-11-vzyala-kadr-article-en-subscrip-d8ac23f137e8f37e&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-kesh-pereehal-na-disk",
       "title": "Лужа · Кеш переехал на диск",
       "category": "Фронтир",
