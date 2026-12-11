@@ -68,6 +68,70 @@
       ]
     },
     {
+      "id": "2026-12-11-ocenku-podnyali-vmeste-s-modelyu",
+      "title": "Лужа · Оценку подняли вместе с моделью",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-11-ocenku-podnyali-vmeste-s-modelyu/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-11-ocenku-podn-header-register-08be2b80693dbe5e&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-11-ocenku-podn-article-en-template-39d61b2e8665de07&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-11-ocenku-podn-article-en-register-105e8eb59bd6c850&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-11-ocenku-podn-article-en-subscrip-3472dfd0d1465264&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-test-ne-dognal-pravku",
+      "title": "Лужа · Тест не догнал правку",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-11-test-ne-dognal-pravku/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-11-test-ne-dog-header-register-5276d528d2a21f9a&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-11-test-ne-dog-article-en-template-42221ff15900ff08&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-11-test-ne-dog-article-en-register-fda6a8f19ae6b840&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-11-test-ne-dog-article-en-subscrip-7a4ec5e0580e041f&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-kesh-pereehal-na-disk",
       "title": "Лужа · Кеш переехал на диск",
       "category": "Фронтир",
