@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-12-12-skorost-poprosili-cenu-zapretili",
+      "title": "Лужа · Скорость попросили, цену запретили",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-12-skorost-poprosili-cenu-zapretili/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-skorost-pop-header-register-e7c4ff0ce3c37070&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-skorost-pop-article-en-template-296166021716e9f1&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-skorost-pop-article-en-register-fabe8fc812c78543&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-skorost-pop-article-en-subscrip-bb63ac885014376c&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-obeshchala-priehat-v-yanvare",
+      "title": "Лужа · Обещала приехать в январе",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-12-obeshchala-priehat-v-yanvare/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-obeshchala--header-register-3d6fe526591a8079&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-obeshchala--article-en-template-c0883cbf6b785c19&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-obeshchala--article-en-register-8a4c7478d0ff2862&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-obeshchala--article-en-subscrip-5687df531c75147f&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-sudyu-postavili-ryadom-s-agentom",
       "title": "Лужа · Судью поставили рядом с агентом",
       "category": "Фронтир",
