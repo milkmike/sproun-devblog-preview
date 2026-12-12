@@ -68,6 +68,70 @@
       ]
     },
     {
+      "id": "2026-12-12-instrukciyu-podlozhili-v-kazhdyy-tiket",
+      "title": "Лужа · Инструкцию подложили в каждый тикет",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-12-instrukciyu-podlozhili-v-kazhdyy-tiket/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-instrukciyu-header-register-945feed95f0a7389&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-instrukciyu-article-en-template-a11ba0474ac66266&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-instrukciyu-article-en-register-e8fd38aa5f44c8f9&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-instrukciyu-article-en-subscrip-3c632a17cb3c2354&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-tirazh-poshel-so-vtorogo-progona",
+      "title": "Лужа · Тираж пошёл со второго прогона",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-12-tirazh-poshel-so-vtorogo-progona/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-tirazh-posh-header-register-d3c8915032ce560c&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-tirazh-posh-article-en-template-7b2f6c3e3f765a2e&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-tirazh-posh-article-en-register-9cb6a6e674888288&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-tirazh-posh-article-en-subscrip-1d5e922773b1d941&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-sudyu-postavili-ryadom-s-agentom",
       "title": "Лужа · Судью поставили рядом с агентом",
       "category": "Фронтир",
