@@ -4,6 +4,70 @@
   "medium": "editorial",
   "campaigns": [
     {
+      "id": "2026-12-12-dali-sutki-na-odnu-zadachu",
+      "title": "Лужа · Дали сутки на одну задачу",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-12-dali-sutki-na-odnu-zadachu/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-dali-sutki--header-register-a9d3645ccc83a0d2&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-dali-sutki--article-en-template-403d1dbbaa8b2d7d&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-dali-sutki--article-en-register-7ce79603fee33683&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-dali-sutki--article-en-subscrip-e9bdea8c978e7dee&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-poezd-hodit-vagonov-net",
+      "title": "Лужа · Поезд ходит, вагонов нет",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-12-poezd-hodit-vagonov-net/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-poezd-hodit-header-register-d6698dc3e6fd7884&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-poezd-hodit-article-en-template-3d20653d6e737c79&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-poezd-hodit-article-en-register-97f11f8a47086bbe&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-12-poezd-hodit-article-en-subscrip-d8a3f0fde0c5428b&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-sudyu-postavili-ryadom-s-agentom",
       "title": "Лужа · Судью поставили рядом с агентом",
       "category": "Фронтир",
