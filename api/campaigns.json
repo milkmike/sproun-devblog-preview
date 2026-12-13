@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-12-13-razreshenie-postavili-do-kassy",
+      "title": "Лужа · Разрешение поставили до кассы",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-13-razreshenie-postavili-do-kassy/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-razreshenie-header-register-5e6f3d9ee774ecbe&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-razreshenie-article-en-template-5fe97c425f4cc6be&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-razreshenie-article-en-register-7c9fb95a1486e394&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-razreshenie-article-en-subscrip-3e31b401e9c89a04&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-doshla-do-vitriny-i-povernula-nazad",
+      "title": "Лужа · Дошла до витрины и повернула назад",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-13-doshla-do-vitriny-i-povernula-nazad/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-doshla-do-v-header-register-b51cf728f6e1c603&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-doshla-do-v-article-en-template-92af7fafc3d658d2&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-doshla-do-v-article-en-register-c8d35682d1820bae&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-doshla-do-v-article-en-subscrip-e6b2c23e8e4c8fa1&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-dali-sutki-na-odnu-zadachu",
       "title": "Лужа · Дали сутки на одну задачу",
       "category": "Новости ИИ",
