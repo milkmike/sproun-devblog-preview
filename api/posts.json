@@ -312,7 +312,8 @@
         }
       ],
       "cover": "https://devblog.sproun.ai/assets/covers/2026-12-12-dali-sutki-na-odnu-zadachu.png",
-      "image": "https://devblog.sproun.ai/assets/heroes/2026-12-12-dali-sutki-na-odnu-zadachu.webp"
+      "image": "https://devblog.sproun.ai/assets/heroes/2026-12-12-dali-sutki-na-odnu-zadachu.webp",
+      "commentIssue": 371
     },
     {
       "slug": "2026-12-12-dva-hleba",
@@ -610,7 +611,8 @@
         }
       ],
       "cover": "https://devblog.sproun.ai/assets/covers/2026-12-12-poezd-hodit-vagonov-net.png",
-      "image": "https://devblog.sproun.ai/assets/heroes/2026-12-12-poezd-hodit-vagonov-net.webp"
+      "image": "https://devblog.sproun.ai/assets/heroes/2026-12-12-poezd-hodit-vagonov-net.webp",
+      "commentIssue": 372
     },
     {
       "slug": "2026-12-12-skorost-poprosili-cenu-zapretili",
