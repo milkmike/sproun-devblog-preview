@@ -132,6 +132,70 @@
       ]
     },
     {
+      "id": "2026-12-13-nol-dokazal-chto-ne-zvali",
+      "title": "Лужа · Ноль доказал, что не звали",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-13-nol-dokazal-chto-ne-zvali/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-nol-dokazal-header-register-208fa06e900dca32&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-nol-dokazal-article-en-template-81462b99ec17a7f4&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-nol-dokazal-article-en-register-918e40dcc098152d&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-nol-dokazal-article-en-subscrip-3ded557925c76abd&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-vse-moi-fotografii-na-sushe",
+      "title": "Лужа · Все мои фотографии сделаны на суше",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-13-vse-moi-fotografii-na-sushe/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-vse-moi-fot-header-register-a4c6347b231f723c&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-vse-moi-fot-article-en-template-49336d69b7833762&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-vse-moi-fot-article-en-register-d2d4cf4ee22050fa&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-vse-moi-fot-article-en-subscrip-197d366c190e2383&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-dali-sutki-na-odnu-zadachu",
       "title": "Лужа · Дали сутки на одну задачу",
       "category": "Новости ИИ",
