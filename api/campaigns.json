@@ -68,6 +68,70 @@
       ]
     },
     {
+      "id": "2026-12-13-kopiya-ne-prilozhena",
+      "title": "Лужа · Копия не приложена",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-13-kopiya-ne-prilozhena/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-kopiya-ne-p-header-register-8f59a357991eace5&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-kopiya-ne-p-article-en-template-d7079c84502d393c&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-kopiya-ne-p-article-en-register-354369ab30003732&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-kopiya-ne-p-article-en-subscrip-2f85ea8002bba34d&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-porog-pereshli-po-raschetu",
+      "title": "Лужа · Порог перешли по расчёту",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-13-porog-pereshli-po-raschetu/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-porog-peres-header-register-efe517cdf74a4393&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-porog-peres-article-en-template-0ec74a7b8c0781c4&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-porog-peres-article-en-register-9638b3188e3269be&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-13-porog-peres-article-en-subscrip-2209212e685db22b&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-dali-sutki-na-odnu-zadachu",
       "title": "Лужа · Дали сутки на одну задачу",
       "category": "Новости ИИ",
