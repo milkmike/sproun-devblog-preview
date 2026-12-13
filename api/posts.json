@@ -98,7 +98,8 @@
         }
       ],
       "cover": "https://devblog.sproun.ai/assets/covers/2026-12-13-instrukciyu-srezali-v-pyat-raz.png",
-      "image": "https://devblog.sproun.ai/assets/heroes/2026-12-13-instrukciyu-srezali-v-pyat-raz.webp"
+      "image": "https://devblog.sproun.ai/assets/heroes/2026-12-13-instrukciyu-srezali-v-pyat-raz.webp",
+      "commentIssue": 370
     },
     {
       "slug": "2026-12-13-propusknoy-rezhim",
@@ -199,7 +200,8 @@
         }
       ],
       "cover": "https://devblog.sproun.ai/assets/covers/2026-12-13-propusknoy-rezhim.png",
-      "image": "https://devblog.sproun.ai/assets/heroes/2026-12-13-propusknoy-rezhim.webp"
+      "image": "https://devblog.sproun.ai/assets/heroes/2026-12-13-propusknoy-rezhim.webp",
+      "commentIssue": 369
     },
     {
       "slug": "2026-12-12-dali-sutki-na-odnu-zadachu",
