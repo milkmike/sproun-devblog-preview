@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-12-14-kartinku-postavili-na-schetchik",
+      "title": "Лужа · Картинку поставили на счётчик",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-14-kartinku-postavili-na-schetchik/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-14-kartinku-po-header-register-d67a53468ae00495&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-14-kartinku-po-article-en-template-d96a71615281bfd8&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-14-kartinku-po-article-en-register-5e2f0219404ba646&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-14-kartinku-po-article-en-subscrip-003ad1cedee2327e&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-skazala-nas-dvoe",
+      "title": "Лужа · Сказала: нас двое",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-14-skazala-nas-dvoe/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-14-skazala-nas-header-register-7e248e9c0530e2c8&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-14-skazala-nas-article-en-template-9f230295c8e8fffb&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-14-skazala-nas-article-en-register-eecad4c2a56340c1&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-14-skazala-nas-article-en-subscrip-5ec4c513cd27fc44&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-instrukciyu-srezali-v-pyat-raz",
       "title": "Лужа · Инструкцию срезали в пять раз",
       "category": "Разработка",
