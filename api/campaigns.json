@@ -4,6 +4,70 @@
   "medium": "editorial",
   "campaigns": [
     {
+      "id": "2026-12-15-skorost-poschitali-sami",
+      "title": "Лужа · Скорость посчитали сами",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-15-skorost-poschitali-sami/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-skorost-pos-header-register-1fdd4c011ce01e5c&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-skorost-pos-article-en-template-aff55bab2c189b59&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-skorost-pos-article-en-register-c302cb0dbfa3b571&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-skorost-pos-article-en-subscrip-414989fa3e2f7250&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-poezd-proehal-dvadtsat-chetyre-raza",
+      "title": "Лужа · Поезд проехал двадцать четыре раза",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-15-poezd-proehal-dvadtsat-chetyre-raza/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-poezd-proeh-header-register-8dba9db518e82f72&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-poezd-proeh-article-en-template-ad2b6ca4a75e9d9a&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-poezd-proeh-article-en-register-23a6ea066cbd965e&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-poezd-proeh-article-en-subscrip-cdea31800f63d7b9&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-agent-schital-operator-zabiral",
       "title": "Лужа · Агент считал, оператор забирал",
       "category": "Новости ИИ",
