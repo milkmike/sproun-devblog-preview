@@ -33,3 +33,23 @@
 .footer-tg img{width:15px;height:15px;opacity:.75;flex-shrink:0}
 .footer-tg:hover img{opacity:1}
 @media(max-width:760px){.footer-tg img{width:14px;height:14px}}
+
+
+/* Рубрики: полка в архиве и блок «ещё из рубрики» */
+.rubric-shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin:28px 0 8px;max-width:1100px}
+.rubric-card{display:flex;flex-direction:column;gap:8px;padding:20px 20px 18px;border:1px solid var(--line,#d8d4c8);text-decoration:none;color:inherit;background:rgba(255,255,255,.35);transition:border-color .2s,transform .2s}
+.rubric-card:hover{border-color:currentColor;transform:translateY(-2px)}
+.rubric-name{font-size:22px;font-weight:500;letter-spacing:-.5px}
+.rubric-count{font-family:var(--mono);font-size:11px;letter-spacing:.06em;opacity:.6}
+.rubric-desc{font-size:13px;line-height:1.45;opacity:.75;margin:0}
+.rubric-latest{list-style:none;margin:6px 0 0;padding:0;font-size:13px;line-height:1.4}
+.rubric-latest li{padding:6px 0;border-top:1px solid var(--line,#e2ded2);opacity:.85}
+.rubric-more{margin-top:auto;font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+details.all-list{margin-top:40px}
+details.all-list summary{cursor:pointer;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:12px 0;border-top:1px solid var(--line,#d8d4c8)}
+.related{margin:48px 0 0;padding:24px 0 0;border-top:1px solid var(--line,#d8d4c8)}
+.related ul{list-style:none;margin:14px 0 16px;padding:0}
+.related li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line,#ece8dc)}
+.related li a{text-decoration:none}
+.related li time{font-family:var(--mono);font-size:10px;letter-spacing:.05em;opacity:.55;white-space:nowrap}
+.topic-meta{font-family:var(--mono);font-size:11px;letter-spacing:.05em;margin:8px 0 0}
