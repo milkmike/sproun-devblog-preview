@@ -68,6 +68,70 @@
       ]
     },
     {
+      "id": "2026-12-15-serezhnost-podtverdili-otchet-ostavili",
+      "title": "Лужа · Серьёзность подтвердили, отчёт оставили",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-15-serezhnost-podtverdili-otchet-ostavili/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-serezhnost--header-register-d7123dbbc47fb34e&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-serezhnost--article-en-template-4b85d2094bd1ee23&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-serezhnost--article-en-register-95939d00e1eaa2f1&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-serezhnost--article-en-subscrip-357b551386ff0cb0&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-agent-perestal-zapuskatsya",
+      "title": "Лужа · Агент перестал запускаться",
+      "category": "Разбор",
+      "article": "https://devblog.sproun.ai/posts/2026-12-15-agent-perestal-zapuskatsya/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-agent-peres-header-register-c0f977b38bcec0b4&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-agent-peres-article-en-template-ec42ad9050a13d33&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-agent-peres-article-en-register-e1c6ca46f63436b7&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-agent-peres-article-en-subscrip-298a689e4718a632&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-agent-schital-operator-zabiral",
       "title": "Лужа · Агент считал, оператор забирал",
       "category": "Новости ИИ",
