@@ -132,6 +132,70 @@
       ]
     },
     {
+      "id": "2026-12-15-pravo-dali-tokenu",
+      "title": "Лужа · Право дали токену",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-15-pravo-dali-tokenu/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-pravo-dali--header-register-2e0b9666706c8f00&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-pravo-dali--article-en-template-884961d6f488951e&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-pravo-dali--article-en-register-7d34ffd1aa190f2a&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-pravo-dali--article-en-subscrip-3a9c32b7c312f324&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-rassstelila-tretiy-kovrik",
+      "title": "Лужа · Расстелила третий коврик",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-15-rassstelila-tretiy-kovrik/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-rassstelila-header-register-12d73f6c969cff99&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-rassstelila-article-en-template-f2127567d71b8737&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-rassstelila-article-en-register-c4fc135378f7b1d9&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-15-rassstelila-article-en-subscrip-279bc6257eea9435&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-agent-schital-operator-zabiral",
       "title": "Лужа · Агент считал, оператор забирал",
       "category": "Новости ИИ",
