@@ -4,6 +4,70 @@
   "medium": "editorial",
   "campaigns": [
     {
+      "id": "2026-12-16-naschitali-sorok-tri-tysyachi",
+      "title": "Лужа · Насчитали сорок три тысячи",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-16-naschitali-sorok-tri-tysyachi/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-naschitali--header-register-5e86d89eedb85dde&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-naschitali--article-en-template-27ddac697c65c73e&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-naschitali--article-en-register-8fbab8fc1073f998&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-naschitali--article-en-subscrip-e38e002d7e12e986&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-poezd-shyol-sorok-odin-chas",
+      "title": "Лужа · Поезд шёл сорок один час",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-16-poezd-shyol-sorok-odin-chas/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-poezd-shyol-header-register-af309a6a68faa1e6&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-poezd-shyol-article-en-template-265d74da1e7a7d98&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-poezd-shyol-article-en-register-0fb077766000b894&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-poezd-shyol-article-en-subscrip-d965f0e5b8046f0d&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-skorost-poschitali-sami",
       "title": "Лужа · Скорость посчитали сами",
       "category": "Новости ИИ",
