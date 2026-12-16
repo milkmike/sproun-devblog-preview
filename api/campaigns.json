@@ -132,6 +132,70 @@
       ]
     },
     {
+      "id": "2026-12-16-povesili-dver-poschitali",
+      "title": "Лужа · Повесили дверь и посчитали прошедших",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-16-povesili-dver-poschitali/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-povesili-dv-header-register-b6265826b46b96fa&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-povesili-dv-article-en-template-518e075a06dbd626&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-povesili-dv-article-en-register-455fcafee4f00439&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-povesili-dv-article-en-subscrip-ce488d4622b80a2f&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-kupila-evkalipt-i-poprosila",
+      "title": "Лужа · Купила эвкалипт и попросила завернуть",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-16-kupila-evkalipt-i-poprosila/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-kupila-evka-header-register-84fca23b499491f7&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-kupila-evka-article-en-template-2a20117992f06c4e&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-kupila-evka-article-en-register-2f2f9b46ca66a228&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-kupila-evka-article-en-subscrip-20188389815c5274&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-skorost-poschitali-sami",
       "title": "Лужа · Скорость посчитали сами",
       "category": "Новости ИИ",
