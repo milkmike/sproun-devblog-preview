@@ -68,6 +68,70 @@
       ]
     },
     {
+      "id": "2026-12-16-svoim-otkryli-chuzhim-zakryli",
+      "title": "Лужа · Своим открыли, чужим закрыли",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-16-svoim-otkryli-chuzhim-zakryli/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-svoim-otkry-header-register-2a2aa9693f3294db&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-svoim-otkry-article-en-template-f59ffa1ef3866d5d&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-svoim-otkry-article-en-register-a94aeb1492cbdad4&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-svoim-otkry-article-en-subscrip-cb51f5adcde82194&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-schet-obedinili-otkaz-ostavili",
+      "title": "Лужа · Счёт объединили, отказ оставили",
+      "category": "Разбор",
+      "article": "https://devblog.sproun.ai/posts/2026-12-16-schet-obedinili-otkaz-ostavili/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-schet-obedi-header-register-4ff19ef8996baca9&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-schet-obedi-article-en-template-efcd59efe389900a&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-schet-obedi-article-en-register-acabe8e0288dadf4&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-16-schet-obedi-article-en-subscrip-d0592150adaa7433&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-skorost-poschitali-sami",
       "title": "Лужа · Скорость посчитали сами",
       "category": "Новости ИИ",
