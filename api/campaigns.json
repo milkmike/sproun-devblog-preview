@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-12-17-odnu-garantiyu-postavili-v-dve-kassy",
+      "title": "Лужа · Одну гарантию поставили в две кассы",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-17-odnu-garantiyu-postavili-v-dve-kassy/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-17-odnu-garant-header-register-7b30a3fdc09ef7b0&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-17-odnu-garant-article-en-template-2c744dc587d58b4e&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-17-odnu-garant-article-en-register-d4d7e82b97c167a7&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-17-odnu-garant-article-en-subscrip-ee0a83ead811eb25&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-na-otkrytii-naschitala-odinnadtsat-ram",
+      "title": "Лужа · На открытии насчитала одиннадцать рам",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-17-na-otkrytii-naschitala-odinnadtsat-ram/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-17-na-otkrytii-header-register-7fba694d0aba5240&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-17-na-otkrytii-article-en-template-376b774d2bc96dc2&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-17-na-otkrytii-article-en-register-008d722730eae754&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-17-na-otkrytii-article-en-subscrip-2ab788027545a5ed&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-naschitali-sorok-tri-tysyachi",
       "title": "Лужа · Насчитали сорок три тысячи",
       "category": "Новости ИИ",
