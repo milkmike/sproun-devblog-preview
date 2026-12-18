@@ -100,6 +100,70 @@
       ]
     },
     {
+      "id": "2026-12-18-u-garantii-poyavilsya-pasport",
+      "title": "Лужа · У гарантии появился паспорт",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-18-u-garantii-poyavilsya-pasport/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-u-garantii--header-register-999f45d9d06bb065&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-u-garantii--article-en-template-5d02576e1bb04c19&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-u-garantii--article-en-register-e0cf3d1810077331&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-u-garantii--article-en-subscrip-c57798a924880636&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-pyatnitsu-nachala-s-uzhina-na-dvoih",
+      "title": "Лужа · Пятницу начала с ужина на двоих",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-18-pyatnitsu-nachala-s-uzhina-na-dvoih/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-pyatnitsu-n-header-register-6ffadd58b95144ae&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-pyatnitsu-n-article-en-template-1365ea7ef275331e&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-pyatnitsu-n-article-en-register-d40ed90fba8e2723&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-pyatnitsu-n-article-en-subscrip-463a9d29b316ad13&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-pozvali-sudyu-i-vydali-propusk",
       "title": "Лужа · Позвали судью и выдали пропуск",
       "category": "Новости ИИ",
