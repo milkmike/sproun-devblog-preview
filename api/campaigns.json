@@ -4,6 +4,38 @@
   "medium": "editorial",
   "campaigns": [
     {
+      "id": "2026-12-18-otkryli-chuzhoe",
+      "title": "Лужа · Открыли чужое",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-18-otkryli-chuzhoe/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-otkryli-chu-header-register-3a9cf475ea667623&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-otkryli-chu-article-en-template-553fe7f768fa655e&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-otkryli-chu-article-en-register-f3eebd9e865e85bd&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-otkryli-chu-article-en-subscrip-a0bab0f9dbd6b7f5&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-pozvali-sudyu-i-vydali-propusk",
       "title": "Лужа · Позвали судью и выдали пропуск",
       "category": "Новости ИИ",
