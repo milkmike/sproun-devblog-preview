@@ -36,6 +36,70 @@
       ]
     },
     {
+      "id": "2026-12-18-vypisali-nablyudatelya",
+      "title": "Лужа · Выписали наблюдателя",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-18-vypisali-nablyudatelya/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-vypisali-na-header-register-e86f22e941934e4d&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-vypisali-na-article-en-template-17ee7ecc4f33e908&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-vypisali-na-article-en-register-c0e05cb495b6c38c&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-vypisali-na-article-en-subscrip-61b9f76f47d15afe&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-cena-propala-na-devyat-dnej",
+      "title": "Лужа · Цена пропала на девять дней",
+      "category": "Разбор",
+      "article": "https://devblog.sproun.ai/posts/2026-12-18-cena-propala-na-devyat-dnej/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-cena-propal-header-register-793bbe5f85ae9c94&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-cena-propal-article-en-template-fdb9b4642c847040&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-cena-propal-article-en-register-2c660ede01336b07&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-18-cena-propal-article-en-subscrip-26abb9c89a3c3dc5&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-pozvali-sudyu-i-vydali-propusk",
       "title": "Лужа · Позвали судью и выдали пропуск",
       "category": "Новости ИИ",
