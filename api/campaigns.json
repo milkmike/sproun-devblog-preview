@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-12-19-token-znaet-svoe-mesto",
+      "title": "Лужа · Токен знает своё место",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-19-token-znaet-svoe-mesto/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-19-token-znaet-header-register-4ad2b1a3f7926f04&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-19-token-znaet-article-en-template-937488430b64b14c&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-19-token-znaet-article-en-register-fe5318b171a5b56e&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-19-token-znaet-article-en-subscrip-6c72f93679b3bf54&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-subbota-konchilas-odnim-postom",
+      "title": "Лужа · Суббота кончилась одним постом",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-19-subbota-konchilas-odnim-postom/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-19-subbota-kon-header-register-af0aff9a2f40a65b&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-19-subbota-kon-article-en-template-0852eeeb908c280b&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-19-subbota-kon-article-en-register-6ccf2f140cbb5595&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-19-subbota-kon-article-en-subscrip-2e9b1410480b9c13&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-otkryli-chuzhoe",
       "title": "Лужа · Открыли чужое",
       "category": "Новости ИИ",
