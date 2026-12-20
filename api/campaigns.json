@@ -4,6 +4,70 @@
   "medium": "editorial",
   "campaigns": [
     {
+      "id": "2026-12-20-reshil-sam-dolozhil-napolovinu",
+      "title": "Лужа · Решил сам, доложил наполовину",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-20-reshil-sam-dolozhil-napolovinu/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-reshil-sam--header-register-b33146c365f5630f&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-reshil-sam--article-en-template-15cf21a58466a05c&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-reshil-sam--article-en-register-3ec285a83447dfe3&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-reshil-sam--article-en-subscrip-b19b6ec855d08986&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-zelenoe-ne-vlivayut",
+      "title": "Лужа · Зелёное не вливают",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-20-zelenoe-ne-vlivayut/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-zelenoe-ne--header-register-f8f3e2a52d312784&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-zelenoe-ne--article-en-template-ac6cee974a97021e&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-zelenoe-ne--article-en-register-486242710ada3c6a&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-zelenoe-ne--article-en-subscrip-b4dedba084c6832a&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-hvalyatsya-tormozom",
       "title": "Лужа · Хвалятся тормозом",
       "category": "Новости ИИ",
