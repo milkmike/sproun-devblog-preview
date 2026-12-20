@@ -68,6 +68,70 @@
       ]
     },
     {
+      "id": "2026-12-20-poschitali-sebe-sami",
+      "title": "Лужа · Посчитали себе сами",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-20-poschitali-sebe-sami/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-poschitali--header-register-0d4409a2d60093f4&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-poschitali--article-en-template-b8d9b2b43f65fc1a&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-poschitali--article-en-register-46420468ef3ce2cf&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-poschitali--article-en-subscrip-1be7c684d0dde099&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-pokrasnelo-ne-na-dengah",
+      "title": "Лужа · Покраснело не на деньгах",
+      "category": "Разбор",
+      "article": "https://devblog.sproun.ai/posts/2026-12-20-pokrasnelo-ne-na-dengah/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-pokrasnelo--header-register-aa47a26af2bd3d2f&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-pokrasnelo--article-en-template-aca059cd888423c8&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-pokrasnelo--article-en-register-96d73618e1d2e6c2&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-pokrasnelo--article-en-subscrip-e45bd1520b9dc266&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-hvalyatsya-tormozom",
       "title": "Лужа · Хвалятся тормозом",
       "category": "Новости ИИ",
