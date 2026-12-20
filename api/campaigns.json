@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-12-20-potolok-i-est-tovar",
+      "title": "Лужа · Потолок и есть товар",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-20-potolok-i-est-tovar/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-potolok-i-e-header-register-f50356112d823643&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-potolok-i-e-article-en-template-114e9d5dbbb21308&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-potolok-i-e-article-en-register-5baef9ea8f1fee0a&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-potolok-i-e-article-en-subscrip-ddca6ef80f6a037a&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-opisala-kadr-po-podpisi",
+      "title": "Лужа · Описала кадр по подписи",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-20-opisala-kadr-po-podpisi/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-opisala-kad-header-register-9ba6a85e673431b1&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-opisala-kad-article-en-template-b62ef40291dd713f&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-opisala-kad-article-en-register-070c5209e1d07ddc&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-opisala-kad-article-en-subscrip-b92fc7e728fc8b84&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-hvalyatsya-tormozom",
       "title": "Лужа · Хвалятся тормозом",
       "category": "Новости ИИ",
