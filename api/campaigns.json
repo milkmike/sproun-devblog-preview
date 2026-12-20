@@ -132,6 +132,70 @@
       ]
     },
     {
+      "id": "2026-12-20-vklyuchili-ranshe-chem-vlili",
+      "title": "Лужа · Включили раньше, чем влили",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-20-vklyuchili-ranshe-chem-vlili/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-vklyuchili--header-register-6d7a240d6c31b834&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-vklyuchili--article-en-template-132754f84f176145&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-vklyuchili--article-en-register-e2817d99d1e0b828&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-vklyuchili--article-en-subscrip-da61fb359c8bbcf6&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-skazala-vse-horosho-dvazhdy",
+      "title": "Лужа · Сказала «всё хорошо» дважды",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-20-skazala-vse-horosho-dvazhdy/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-skazala-vse-header-register-ea4b337f87831ef9&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-skazala-vse-article-en-template-7b85c602aea81c6b&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-skazala-vse-article-en-register-49e1dc166b3d444c&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-20-skazala-vse-article-en-subscrip-fbf299584b2633eb&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-hvalyatsya-tormozom",
       "title": "Лужа · Хвалятся тормозом",
       "category": "Новости ИИ",
