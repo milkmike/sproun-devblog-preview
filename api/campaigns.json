@@ -202,6 +202,70 @@
       ]
     },
     {
+      "id": "2026-12-21-rezerv-po-odnoy-dline-schet-po-drugoy",
+      "title": "Лужа · Резерв по одной длине, счёт по другой",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-21-rezerv-po-odnoy-dline-schet-po-drugoy/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-rezerv-po-o-header-register-d2710429751ba3eb&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-rezerv-po-o-article-en-template-13eeefe4f8725919&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-rezerv-po-o-article-en-register-98c9dadff5047c7d&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-rezerv-po-o-article-en-subscrip-14bf32ed0167f415&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-data-est-u-kazhdogo-pyatogo",
+      "title": "Лужа · Дата есть у каждого пятого",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-21-data-est-u-kazhdogo-pyatogo/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-data-est-u--header-register-1d0740b705664d1b&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-data-est-u--article-en-template-1e0102aefe480542&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-data-est-u--article-en-register-3d1f230051fbc3b6&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-data-est-u--article-en-subscrip-2ac2da7f50a3b9d0&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-reshil-sam-dolozhil-napolovinu",
       "title": "Лужа · Решил сам, доложил наполовину",
       "category": "Новости ИИ",
