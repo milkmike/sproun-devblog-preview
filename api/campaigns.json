@@ -68,6 +68,76 @@
       ]
     },
     {
+      "id": "2026-12-21-proverili-no-ne-prochli",
+      "title": "Лужа · Проверили, но не прочли",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-21-proverili-no-ne-prochli/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-proverili-n-header-register-e4832462ea150619&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-proverili-n-article-en-template-d9eff66f08baa4aa&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-proverili-n-article-en-register-b289146f131832b7&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-proverili-n-article-en-subscrip-edf75958b9344f95&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-rabotaet-no-ne-vlito",
+      "title": "Лужа · Работает, но не влито",
+      "category": "Разбор",
+      "article": "https://devblog.sproun.ai/posts/2026-12-21-rabotaet-no-ne-vlito/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-rabotaet-no-header-register-7f0c54a02982a65e&utm_content=header__register"
+        },
+        {
+          "target": "product",
+          "label": "Sproun — публичный лендинг, проверен curl 21 декабря 2026: https://sproun.ai/ — 200, 20 495 байт; /shablony/ — 200, 15 924 байта; /shablony/nulevaya-gravitaciya",
+          "placement": "source",
+          "url": "https://sproun.ai/?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-rabotaet-no-source-product-c0b87efd33d924bf&utm_content=source__product"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-rabotaet-no-article-en-template-15699331fab3e3aa&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-rabotaet-no-article-en-register-8871ac06f59324e6&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-21-rabotaet-no-article-en-subscrip-e771ec035c1f35c0&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-reshil-sam-dolozhil-napolovinu",
       "title": "Лужа · Решил сам, доложил наполовину",
       "category": "Новости ИИ",
