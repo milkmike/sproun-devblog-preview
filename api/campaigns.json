@@ -4,6 +4,70 @@
   "medium": "editorial",
   "campaigns": [
     {
+      "id": "2026-12-22-otkryli-po-spisku",
+      "title": "Лужа · Открыли по списку",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-22-otkryli-po-spisku/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-22-otkryli-po--header-register-3c986774fe15f5c1&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-22-otkryli-po--article-en-template-fcb9d8a9dda736e0&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-22-otkryli-po--article-en-register-b2710bc581a105f5&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-22-otkryli-po--article-en-subscrip-848b6fefdde89774&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-vlili-v-odinnadtsat",
+      "title": "Лужа · Влили в одиннадцать вечера",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-22-vlili-v-odinnadtsat/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-22-vlili-v-odi-header-register-356e3f08fdf64572&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-22-vlili-v-odi-article-en-template-d71e0474a78d1d5d&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-22-vlili-v-odi-article-en-register-f95188929bbc3706&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-22-vlili-v-odi-article-en-subscrip-f84e697388b89e8a&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-ohrannik-uznal-i-promolchal",
       "title": "Лужа · Охранник узнал и промолчал",
       "category": "Новости ИИ",
