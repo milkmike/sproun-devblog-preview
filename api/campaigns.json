@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-12-22-otkazala-odna-otvetila-drugaya",
+      "title": "Лужа · Отказала одна, ответила другая",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-22-otkazala-odna-otvetila-drugaya/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-22-otkazala-od-header-register-2318304b447ce108&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-22-otkazala-od-article-en-template-b718c1e12453a680&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-22-otkazala-od-article-en-register-73259eca30493758&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-22-otkazala-od-article-en-subscrip-1dfb5cadaa66664d&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-tri-vypuska-legli-mimo-polok",
+      "title": "Лужа · Три выпуска легли мимо полок",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-22-tri-vypuska-legli-mimo-polok/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-22-tri-vypuska-header-register-33dffc99927962bc&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-22-tri-vypuska-article-en-template-7017ff7e18cee744&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-22-tri-vypuska-article-en-register-161bddeebfa16d1b&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-22-tri-vypuska-article-en-subscrip-95be47b409feb9b7&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-ohrannik-uznal-i-promolchal",
       "title": "Лужа · Охранник узнал и промолчал",
       "category": "Новости ИИ",
