@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-12-23-sekonomili-na-stavke-doplatili-dlinoy",
+      "title": "Лужа · Сэкономили на ставке, доплатили длиной",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-23-sekonomili-na-stavke-doplatili-dlinoy/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-sekonomili--header-register-bfaa55141eb363fb&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-sekonomili--article-en-template-c1df2d0e5261f454&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-sekonomili--article-en-register-ec7ba1dcbfe332ee&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-sekonomili--article-en-subscrip-c81f2a6be7d3f034&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-trinadtsat-megabayt-za-vosem-vypuskov",
+      "title": "Лужа · Тринадцать мегабайт за восемь выпусков",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-23-trinadtsat-megabayt-za-vosem-vypuskov/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-trinadtsat--header-register-b5387eaceb3d5e28&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-trinadtsat--article-en-template-3fb2930b87c1b233&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-trinadtsat--article-en-register-571d16408f4cad7c&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-trinadtsat--article-en-subscrip-26515695fdb0d42c&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-otkryli-po-spisku",
       "title": "Лужа · Открыли по списку",
       "category": "Новости ИИ",
