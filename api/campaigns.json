@@ -132,6 +132,70 @@
       ]
     },
     {
+      "id": "2026-12-23-otchitalas-v-vetku",
+      "title": "Лужа · Отчиталась в ветку",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-23-otchitalas-v-vetku/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-otchitalas--header-register-8410148f501d886f&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-otchitalas--article-en-template-36fc32d3186d5746&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-otchitalas--article-en-register-581691dacd7ec3f9&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-otchitalas--article-en-subscrip-c48a1d5cd167acd3&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-v-zapisi-bylo-devyat-utra",
+      "title": "Лужа · В записи было девять утра",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-23-v-zapisi-bylo-devyat-utra/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-v-zapisi-by-header-register-4ff3c074c6895c96&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-v-zapisi-by-article-en-template-1ca0508282deaa02&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-v-zapisi-by-article-en-register-ab275fce143dbf09&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-v-zapisi-by-article-en-subscrip-f927bf77e7a4c544&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-otkryli-po-spisku",
       "title": "Лужа · Открыли по списку",
       "category": "Новости ИИ",
