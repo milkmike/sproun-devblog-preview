@@ -68,6 +68,70 @@
       ]
     },
     {
+      "id": "2026-12-23-dostali-napisannoe",
+      "title": "Лужа · Достали написанное",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-23-dostali-napisannoe/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-dostali-nap-header-register-15836b4b87b32de1&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-dostali-nap-article-en-template-01fa3e1d52ccf24f&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-dostali-nap-article-en-register-319bec806af200c0&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-dostali-nap-article-en-subscrip-72f85f8ecce0eae3&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-vylozhili-no-ne-vlili",
+      "title": "Лужа · Выложили, но не влили",
+      "category": "Разбор",
+      "article": "https://devblog.sproun.ai/posts/2026-12-23-vylozhili-no-ne-vlili/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-vylozhili-n-header-register-e869a29b7fa1480f&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-vylozhili-n-article-en-template-3def0a714155af88&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-vylozhili-n-article-en-register-e9e4c7b9c547adb3&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-23-vylozhili-n-article-en-subscrip-15cd1c43d13f208d&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-otkryli-po-spisku",
       "title": "Лужа · Открыли по списку",
       "category": "Новости ИИ",
