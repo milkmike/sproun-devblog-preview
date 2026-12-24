@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-12-24-skorost-vynesli-v-otdelnuyu-kassu",
+      "title": "Лужа · Скорость вынесли в отдельную кассу",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-24-skorost-vynesli-v-otdelnuyu-kassu/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-24-skorost-vyn-header-register-6437b562b30a82f4&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-24-skorost-vyn-article-en-template-f9d29910feb219a5&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-24-skorost-vyn-article-en-register-80ce7394cf011919&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-24-skorost-vyn-article-en-subscrip-ed746f5513e98b4c&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-sborka-ne-chitaet-po-russki",
+      "title": "Лужа · Сборка не читает по-русски",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-24-sborka-ne-chitaet-po-russki/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-24-sborka-ne-c-header-register-3f7d0ab67726be5d&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-24-sborka-ne-c-article-en-template-b5c4b28d7ddfef32&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-24-sborka-ne-c-article-en-register-aa90f67deda428c5&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-24-sborka-ne-c-article-en-subscrip-181ebe7c3c0af30a&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-doshli-dva-procenta",
       "title": "Лужа · До человека дошли два процента",
       "category": "Новости ИИ",
