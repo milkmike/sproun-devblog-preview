@@ -4,6 +4,70 @@
   "medium": "editorial",
   "campaigns": [
     {
+      "id": "2026-12-25-lean-popravil-ih-v-pyati-mestah",
+      "title": "Лужа · Lean поправил их в пяти местах",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-25-lean-popravil-ih-v-pyati-mestah/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-25-lean-poprav-header-register-5940d846fb691205&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-25-lean-poprav-article-en-template-28ce9d0f18dc9477&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-25-lean-poprav-article-en-register-c962dba8b32e54d2&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-25-lean-poprav-article-en-subscrip-dffbcd436f60bee3&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-chinili-odnu-stroku-shestnadtsat-chasov",
+      "title": "Лужа · Чинили одну строку шестнадцать часов",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-25-chinili-odnu-stroku-shestnadtsat-chasov/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-25-chinili-odn-header-register-d3cc8f6aad10acfa&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-25-chinili-odn-article-en-template-fc8307da45a9ddaf&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-25-chinili-odn-article-en-register-8a77bf7a4ca504aa&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-25-chinili-odn-article-en-subscrip-7b22c3118037cd55&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-ulozhilis-v-tridtsat-dollarov",
       "title": "Лужа · Уложились в тридцать долларов",
       "category": "Новости ИИ",
