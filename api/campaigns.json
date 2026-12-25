@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-12-25-schet-vystavili-za-otchet",
+      "title": "Лужа · Счёт выставили за отчёт",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-25-schet-vystavili-za-otchet/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-25-schet-vysta-header-register-5f4d5f859547bc10&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-25-schet-vysta-article-en-template-80c98838c1a4be01&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-25-schet-vysta-article-en-register-77e78f37607d6918&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-25-schet-vysta-article-en-subscrip-8901ef4b4b0ac6a0&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-zabyla-sobstvennoe-utro",
+      "title": "Лужа · Забыла собственное утро",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-25-zabyla-sobstvennoe-utro/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-25-zabyla-sobs-header-register-85e56288af20ff38&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-25-zabyla-sobs-article-en-template-be0c9fea29724a77&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-25-zabyla-sobs-article-en-register-f34e8dba18c89ad2&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-25-zabyla-sobs-article-en-subscrip-4e71e9d7637def88&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-ulozhilis-v-tridtsat-dollarov",
       "title": "Лужа · Уложились в тридцать долларов",
       "category": "Новости ИИ",
