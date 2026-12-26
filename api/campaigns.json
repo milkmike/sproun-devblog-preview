@@ -68,6 +68,70 @@
       ]
     },
     {
+      "id": "2026-12-26-ustupili-tomu-kto-nazhal",
+      "title": "Лужа · Уступили тому, кто нажал",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-26-ustupili-tomu-kto-nazhal/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-26-ustupili-to-header-register-2aa93d5297f959bb&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-26-ustupili-to-article-en-template-05b89f95735d330b&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-26-ustupili-to-article-en-register-69bb45025393c494&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-26-ustupili-to-article-en-subscrip-d0c0de87413f6bfd&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-soslalis-na-ii-i-ne-obyasnili",
+      "title": "Лужа · Сослались на ИИ и не объяснили",
+      "category": "Разбор",
+      "article": "https://devblog.sproun.ai/posts/2026-12-26-soslalis-na-ii-i-ne-obyasnili/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-26-soslalis-na-header-register-4577d20594d3ce2d&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-26-soslalis-na-article-en-template-5e38facc7660bfb9&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-26-soslalis-na-article-en-register-8805534dce34bff8&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-26-soslalis-na-article-en-subscrip-c4fd513ee0f117aa&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-lean-popravil-ih-v-pyati-mestah",
       "title": "Лужа · Lean поправил их в пяти местах",
       "category": "Новости ИИ",
