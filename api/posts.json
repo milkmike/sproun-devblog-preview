@@ -416,8 +416,8 @@
           "url": "https://google.github.io/eng-practices/review/reviewer/comments.html"
         },
         {
-          "label": "GitHub Docs — «About pull request reviews»: у ревью три решения — «Comment», «Approve», «Request changes»; ревью — запись в истории правки. Проверено curl 27.12.2026: 200",
-          "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews"
+          "label": "GitHub Docs — «Pull request reviews»: Comment — общий отзыв без одобрения и без требования изменений, Approve — «сигнал, что изменения готовы к слиянию», Request changes — «отзыв, который автор должен разобрать до слияния»; ревью — запись в истории правки. Проверено curl 27.12.2026: 200 (14 345 Б); прежний адрес about-pull-request-reviews отвечает 301 на эту страницу",
+          "url": "https://docs.github.com/en/pull-requests/reference/pull-request-reviews"
         },
         {
           "label": "Лужа, 26 декабря 2026 — «Ревью напечатал владелец»: вчерашний разбор ручных вердиктов и первые данные о issue 2639 (86 утверждений, важность не указана)",
