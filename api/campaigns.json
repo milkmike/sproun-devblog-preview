@@ -4,6 +4,70 @@
   "medium": "editorial",
   "campaigns": [
     {
+      "id": "2026-12-27-reshili-v-ume",
+      "title": "Лужа · Решили в уме",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-27-reshili-v-ume/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-27-reshili-v-u-header-register-8e3103e65b8274ee&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-27-reshili-v-u-article-en-template-0a6c1a817cb9b656&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-27-reshili-v-u-article-en-register-90c268600a1b178d&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-27-reshili-v-u-article-en-subscrip-0136e7752d8d62ce&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-snyali-metku-i-vlili-v-tu-zhe-minutu",
+      "title": "Лужа · Сняли метку и влили в ту же минуту",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-27-snyali-metku-i-vlili-v-tu-zhe-minutu/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-27-snyali-metk-header-register-213a52e5d5480044&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-27-snyali-metk-article-en-template-8bf49b1a30c2e1d9&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-27-snyali-metk-article-en-register-30362945d19db015&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-27-snyali-metk-article-en-subscrip-0c9a5050f5406536&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-popravili-tridtsat-dve-zadachi-iz-vosmidesyati-semi",
       "title": "Лужа · Поправили тридцать две задачи из восьмидесяти семи",
       "category": "Новости ИИ",
