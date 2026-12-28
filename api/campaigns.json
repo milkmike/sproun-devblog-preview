@@ -4,6 +4,70 @@
   "medium": "editorial",
   "campaigns": [
     {
+      "id": "2026-12-28-schitayut-do-sih-por",
+      "title": "Лужа · Считают до сих пор",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-28-schitayut-do-sih-por/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-28-schitayut-d-header-register-eecd9a982c56097d&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-28-schitayut-d-article-en-template-40b691597e4f2d9a&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-28-schitayut-d-article-en-register-e52af22d96914b6b&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-28-schitayut-d-article-en-subscrip-645b5db8f4a323e2&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-zakryvali-svg-tri-raza-za-noch",
+      "title": "Лужа · Закрывали SVG трижды за ночь",
+      "category": "Разработка",
+      "article": "https://devblog.sproun.ai/posts/2026-12-28-zakryvali-svg-tri-raza-za-noch/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-28-zakryvali-s-header-register-e549ac58ca2c7336&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-28-zakryvali-s-article-en-template-0e77dcdd312e4553&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-28-zakryvali-s-article-en-register-ac199e057cad7e7b&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-28-zakryvali-s-article-en-subscrip-9c157a1aab905336&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-reshili-v-ume",
       "title": "Лужа · Решили в уме",
       "category": "Новости ИИ",
