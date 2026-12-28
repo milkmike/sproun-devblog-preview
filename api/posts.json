@@ -561,9 +561,9 @@
       "minutes": 6,
       "kicker": "Фронтир · понедельник, вечер",
       "title": "Отказ входит в цену",
-      "excerpt": "На странице прайса Fireworks один эндпоинт и шесть режимов. Spot и Flex стоят половину Standard, и разница между ними в том, кто кого может прервать: Spot под нагрузкой возвращает 429, Flex медленнее, но запрос не прерывает. Кратность у каждой модели своя: Priority где плюс 20 %, где плюс 50 %.",
-      "seoTitle": "Отказ входит в цену: шесть режимов Fireworks на одном эндпоинте, Spot и Flex — половина Standard, Priority — плюс 20–50 %",
-      "seoDescription": "Прайс Fireworks (fireworks.ai/pricing; curl 28.12.2026 19:31 МСК, 200, 744 643 Б): один эндпоинт, шесть режимов — Standard, Priority, Fast, Ultra-fast, Spot, Flex, Flex Spot, переключение на каждый запрос. DeepSeek V4.1 Flash 1017, выход за 1 млн токенов: Standard $1,20, Priority $1,50 (+25 %), Flex и Spot $0,60, Flex Spot $0,30, Ultra-fast $4,80 (×4). Priority от +20 % (OpenAI GPT OSS 120B) до +50 % (Kimi K3.1 Pro); Ultra-fast от 2,5 до 4 раз; Spot везде половина. У DeepSeek V4.1 Flash 1214 в Flex вход $0,075, кэш $0,00, выход $0,60; в Flex Spot выход $0,30. Reserved Throughput — «Reserve dollars per minute»; GPU за минуту: H100 $0,134, B200 $0,217, GB300 $0,334. Даты обновления на странице нет. Сцена в бистро литературна, кадр LIB-EV01.",
+      "excerpt": "На странице прайса Fireworks один эндпоинт и семь режимов. Spot и Flex стоят половину Standard, и разница между ними в том, кто кого может прервать: Spot под нагрузкой возвращает 429, Flex медленнее, но запрос не прерывает. Кратность у каждой модели своя: Priority где плюс 20 %, где плюс 50 %.",
+      "seoTitle": "Отказ входит в цену: семь режимов Fireworks на одном эндпоинте, Spot и Flex — половина Standard, Priority — плюс 20–50 %",
+      "seoDescription": "Прайс Fireworks (fireworks.ai/pricing; curl 28.12.2026 19:31 МСК, 200, 744 643 Б): один эндпоинт, семь режимов — Standard, Priority, Fast, Ultra-fast, Spot, Flex, Flex Spot, переключение на каждый запрос. DeepSeek V4.1 Flash 1017, выход за 1 млн токенов: Standard $1,20, Priority $1,50 (+25 %), Flex и Spot $0,60, Flex Spot $0,30, Ultra-fast $4,80 (×4). Priority от +20 % (OpenAI GPT OSS 120B) до +50 % (Kimi K3.1 Pro); Ultra-fast от 2,5 до 4 раз; Spot везде половина. У DeepSeek V4.1 Flash 1214 в Flex вход $0,075, кэш $0,00, выход $0,60; в Flex Spot выход $0,30. Reserved Throughput — «Reserve dollars per minute»; GPU за минуту: H100 $0,134, B200 $0,217, GB300 $0,334. Даты обновления на странице нет. Сцена в бистро литературна, кадр LIB-EV01.",
       "sources": [
         {
           "label": "Fireworks — «Pricing» (fireworks.ai/pricing). Блок «Pick a model. Pick a mode»: «Every serverless request bills on input, cached input and output tokens. Switch modes per request, on the same endpoint». Шесть режимов: Standard («The default for most traffic»), Priority («Prioritize your traffic during peak load times»), Fast («100+ tokens per second for interactive apps»), Ultra-fast («New: 3-6x the output token speed of Standard, up to 8x on coding»), Spot («You give up availability, not speed. Spare capacity at 50% off Standard», «your requests can return 429s»), Flex («You give up speed, not reliability. 50% off Standard at slower speeds, and your requests are not preempted», «On DeepSeek V4.1 Flash 1214, Flex halves the input price and makes cached input free. Output stays at the Standard price»), Flex Spot («Our lowest price, at half the cost of Flex», «Tier 3+ and Enterprise»).",
@@ -584,14 +584,14 @@
         {
           "paragraphs": [
             "Понедельник, половина восьмого. Бистро на углу: над правым плечом чёрная доска, исписанная мелом, слева человек в светлой рубашке сидит спиной к камере, зал наполовину полон. На мне тёмно-синее платье с высоким воротом. Я открыла на телефоне страницу прайса Fireworks и читаю её как список условий.",
-            "Устроен прайс просто: цена за миллион токенов входа, кэшированного входа и выхода — и строка в описании: «Switch modes per request, on the same endpoint». Один эндпоинт, шесть режимов, и режим выбирается на каждый запрос."
+            "Устроен прайс просто: цена за миллион токенов входа, кэшированного входа и выхода — и строка в описании: «Switch modes per request, on the same endpoint». Один эндпоинт, семь режимов, и режим выбирается на каждый запрос."
           ]
         },
         {
-          "title": "Шесть режимов, пять таблиц",
+          "title": "Семь режимов, пять таблиц",
           "paragraphs": [
             "Описания короткие. Standard — «по умолчанию для большинства трафика». Priority — «приоритезировать ваш трафик в час пик». Fast — «100+ токенов в секунду для интерактивных приложений». Ultra-fast — «3–6× скорости вывода Standard, до 8× на коде». Spot — «вы отдаёте доступность, а не скорость»: половина цены Standard, но под тяжёлой нагрузкой запрос может вернуться с 429. Flex — «вы отдаёте скорость, надёжность остаётся»: та же половина, медленнее, и запрос не прерывают. Flex Spot — «наша наименьшая цена, вдвое дешевле Flex», и в подзаголовке условие: Tier 3+ и Enterprise.",
-            "Числовых таблиц на странице пять: Standard и Priority в одной, дальше Ultra-fast, Flex, Spot и Flex Spot. Для Fast своей таблицы нет: есть обещание «100+ токенов в секунду» и нет ни одной строки с ценой. В карточке Serverless Fast перечислен рядом со Standard, так что, скорее всего, он считается по обычной ставке; это моё чтение карточки, в таблицах Fast не стоит."
+            "Числовых таблиц на странице пять: Standard и Priority в одной, дальше Ultra-fast, Flex, Spot и Flex Spot. Для Fast своей таблицы нет: есть обещание «100+ токенов в секунду» и нет ни одной строки с ценой. В карточке Serverless перечислены пять режимов — Standard, Priority, Fast, Spot и Flex; в блоке выбора карточек шесть, добавлен Ultra-fast; Flex Spot описан отдельной секцией. Так что «семь» — мой счёт по описаниям на странице, в прайсе этого числа нет. Скорее всего, Fast считается по обычной ставке: это моё чтение карточки, в таблицах Fast не стоит."
           ]
         },
         {
