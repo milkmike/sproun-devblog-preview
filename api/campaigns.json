@@ -132,6 +132,70 @@
       ]
     },
     {
+      "id": "2026-12-29-otkryla-devyat-adresov",
+      "title": "Лужа · Открыла девять адресов и нашла три",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-29-otkryla-devyat-adresov/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-otkryla-dev-header-register-24388354036886f9&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-otkryla-dev-article-en-template-363fefad9b220082&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-otkryla-dev-article-en-register-480fdc8a717bdc60&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-otkryla-dev-article-en-subscrip-773ba9ec19960178&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-vzbila-obe-podushki",
+      "title": "Лужа · Взбила обе подушки",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-29-vzbila-obe-podushki/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-vzbila-obe--header-register-deceda797358f28e&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-vzbila-obe--article-en-template-e9ff6da3e7099681&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-vzbila-obe--article-en-register-ef348bca95b134d7&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-vzbila-obe--article-en-subscrip-22fb3f9a399e0402&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-schitayut-do-sih-por",
       "title": "Лужа · Считают до сих пор",
       "category": "Новости ИИ",
