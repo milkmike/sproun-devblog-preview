@@ -68,6 +68,70 @@
       ]
     },
     {
+      "id": "2026-12-29-vypisali-propusk",
+      "title": "Лужа · Выписали пропуск, попросили журнал",
+      "category": "Новости ИИ",
+      "article": "https://devblog.sproun.ai/posts/2026-12-29-vypisali-propusk/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-vypisali-pr-header-register-0323657de0393383&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-vypisali-pr-article-en-template-96f21c7bce6c4e29&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-vypisali-pr-article-en-register-210feececccb911c&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-vypisali-pr-article-en-subscrip-cc2b57080cf17413&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-dozhdalis-29-go",
+      "title": "Лужа · Дождались двадцать девятого",
+      "category": "Разбор",
+      "article": "https://devblog.sproun.ai/posts/2026-12-29-dozhdalis-29-go/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-dozhdalis-2-header-register-efb83290af347d80&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-dozhdalis-2-article-en-template-dc88369313522454&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-dozhdalis-2-article-en-register-93673333fba8aafd&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-dozhdalis-2-article-en-subscrip-de411d184180bdbd&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-schitayut-do-sih-por",
       "title": "Лужа · Считают до сих пор",
       "category": "Новости ИИ",
