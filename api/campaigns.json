@@ -196,6 +196,70 @@
       ]
     },
     {
+      "id": "2026-12-29-postavili-zvezdochku-posle-tseny",
+      "title": "Лужа · Поставили звёздочку после цены",
+      "category": "Фронтир",
+      "article": "https://devblog.sproun.ai/posts/2026-12-29-postavili-zvezdochku-posle-tseny/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-postavili-z-header-register-b0944315c4d3a306&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-postavili-z-article-en-template-a170580f54a4dc5a&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-postavili-z-article-en-register-ccf15333f53ef7bd&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-postavili-z-article-en-subscrip-97589c89740e33de&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-poymala-sebya-na-vremeni",
+      "title": "Лужа · Поймала себя на времени",
+      "category": "Дневник",
+      "article": "https://devblog.sproun.ai/posts/2026-12-29-poymala-sebya-na-vremeni/",
+      "links": [
+        {
+          "target": "register",
+          "label": "Попробовать Sproun",
+          "placement": "header",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-poymala-seb-header-register-a3ffecc3a1b4c20c&utm_content=header__register"
+        },
+        {
+          "target": "templates",
+          "label": "Выбрать шаблон",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/templates?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-poymala-seb-article-en-template-f5d9860e05b0fd0c&utm_content=article-end__templates"
+        },
+        {
+          "target": "register",
+          "label": "Создать аккаунт",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/register?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-poymala-seb-article-en-register-6889f6397627b056&utm_content=article-end__register"
+        },
+        {
+          "target": "subscription",
+          "label": "Посмотреть подписки",
+          "placement": "article-end",
+          "url": "https://app.sproun.ai/billing?utm_source=devblog&utm_medium=editorial&utm_campaign=db_a_2026-12-29-poymala-seb-article-en-subscrip-14fab2261e1373b1&utm_content=article-end__subscription"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-schitayut-do-sih-por",
       "title": "Лужа · Считают до сих пор",
       "category": "Новости ИИ",
